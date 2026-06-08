@@ -1,0 +1,32 @@
+{
+    "seed": 123,
+    "L": 32.0,
+    "N": 180,
+    "steps": 800,
+    "speed": 0.5,
+    "interaction_radius": 3.0,
+    "cluster_radius": 3.0,
+    "noise": 0.4,
+    "w_align": 1.0,
+    "w_food": 4.0,
+    "use_food": true,
+    "food_positions": [
+        [
+            8.0,
+            16.0
+        ],
+        [
+            24.0,
+            16.0
+        ]
+    ],
+    "eat_radius": 0.6,
+    "dynamic_food": false,
+    "respawn_delay": 80,
+    "use_hunger": false,
+    "hunger_increase": 0.002,
+    "hunger_reset_value": 0.0,
+    "initial_hunger": 1.0,
+    "max_hunger": 1.0,
+    "clustered_initialisation": true
+}
